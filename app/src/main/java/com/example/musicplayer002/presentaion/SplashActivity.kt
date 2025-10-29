@@ -14,7 +14,6 @@ class SplashActivity : AppCompatActivity() {
         setContent {
             SplashScreen(onStartClick = {
                 startActivity(Intent(this@SplashActivity, SongListActivity::class.java))
-
             }
             )
         }
